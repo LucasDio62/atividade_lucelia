@@ -1,0 +1,22 @@
+{
+  "name": "ativide_lulcelia",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "cypress": "^15.14.2",
+    "jest": "^30.3.0",
+    "supertest": "^7.2.2"
+  },
+  "description": ""
+}
